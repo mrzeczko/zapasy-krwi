@@ -805,3 +805,6 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-11-29T06:10+01:00,Warszawa,plytki,0-,,100,100
 2026-11-29T06:10+01:00,Warszawa,plytki,B-,,100,100
 2026-11-29T08:10+01:00,Szczecin,krew,0+,high,,100
+2026-11-29T12:10+01:00,Racibórz,krew,B+,low,,30
+2026-11-29T12:10+01:00,Warszawa,plytki,0+,,50,50
+2026-11-29T12:10+01:00,Warszawa,plytki,A-,,5,5
