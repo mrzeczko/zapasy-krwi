@@ -844,3 +844,8 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-11-30T13:10+01:00,Racibórz,krew,AB-,low,,30
 2026-11-30T14:10+01:00,Kielce,krew,0-,medium,,50
 2026-11-30T14:10+01:00,Kielce,krew,A+,sufficient,,75
+2026-11-30T15:10+01:00,Katowice,krew,0-,,21,21
+2026-11-30T15:10+01:00,Katowice,krew,A-,,56,56
+2026-11-30T15:10+01:00,Katowice,krew,A+,,99,99
+2026-11-30T15:10+01:00,Katowice,krew,B-,,53,53
+2026-11-30T15:10+01:00,Katowice,krew,AB-,,20,20
