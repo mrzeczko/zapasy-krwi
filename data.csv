@@ -825,3 +825,8 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-11-30T10:10+01:00,Poznań,krew,B-,medium,,50
 2026-11-30T10:10+01:00,Szczecin,krew,0+,low,,30
 2026-11-30T10:10+01:00,Szczecin,krew,A+,medium,,50
+2026-11-30T11:10+01:00,Poznań,krew,0-,critical,,10
+2026-11-30T11:10+01:00,Poznań,krew,A-,low,,30
+2026-11-30T11:10+01:00,Poznań,krew,B-,critical,,10
+2026-11-30T11:10+01:00,Poznań,krew,AB-,medium,,50
+2026-11-30T11:10+01:00,Racibórz,krew,A+,low,,30
