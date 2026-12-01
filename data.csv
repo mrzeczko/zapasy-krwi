@@ -897,3 +897,9 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-01T15:10+01:00,Katowice,krew,B-,,45,45
 2026-12-01T15:10+01:00,Katowice,krew,AB-,,24,24
 2026-12-01T15:10+01:00,Katowice,krew,AB+,,97,97
+2026-12-01T18:10+01:00,Racibórz,krew,0-,critical,,10
+2026-12-01T18:10+01:00,Racibórz,krew,0+,medium,,50
+2026-12-01T18:10+01:00,Racibórz,krew,A-,low,,30
+2026-12-01T18:10+01:00,Racibórz,krew,B-,critical,,10
+2026-12-01T18:10+01:00,Radom,plytki,A-,critical,,10
+2026-12-01T18:10+01:00,Radom,plytki,AB-,low,,30
