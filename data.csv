@@ -862,3 +862,8 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-01T09:10+01:00,Rzeszów,krew,0-,low,,30
 2026-12-01T09:10+01:00,Rzeszów,krew,A+,low,,30
 2026-12-01T09:10+01:00,Rzeszów,krew,B-,low,,30
+2026-12-01T10:10+01:00,Poznań,krew,0-,medium,,50
+2026-12-01T10:10+01:00,Poznań,krew,A-,high,,100
+2026-12-01T10:10+01:00,Poznań,krew,B-,medium,,50
+2026-12-01T10:10+01:00,Poznań,krew,AB-,high,,100
+2026-12-01T10:10+01:00,Szczecin,krew,A-,critical,,10
