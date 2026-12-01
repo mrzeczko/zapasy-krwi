@@ -891,3 +891,9 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-01T14:10+01:00,Wałbrzych,krew,A+,medium,,50
 2026-12-01T14:10+01:00,Wałbrzych,krew,B-,low,,30
 2026-12-01T14:10+01:00,Wałbrzych,krew,AB-,low,,30
+2026-12-01T15:10+01:00,Katowice,krew,0-,,24,24
+2026-12-01T15:10+01:00,Katowice,krew,A-,,46,46
+2026-12-01T15:10+01:00,Katowice,krew,A+,,93,93
+2026-12-01T15:10+01:00,Katowice,krew,B-,,45,45
+2026-12-01T15:10+01:00,Katowice,krew,AB-,,24,24
+2026-12-01T15:10+01:00,Katowice,krew,AB+,,97,97
