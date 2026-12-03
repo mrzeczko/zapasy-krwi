@@ -980,3 +980,14 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-03T11:10+01:00,Racibórz,krew,0+,high,,100
 2026-12-03T11:10+01:00,Racibórz,krew,A+,medium,,50
 2026-12-03T11:10+01:00,Racibórz,krew,B+,medium,,50
+2026-12-03T12:10+01:00,Racibórz,krew,0-,high,,100
+2026-12-03T12:10+01:00,Racibórz,krew,A-,high,,100
+2026-12-03T12:10+01:00,Racibórz,krew,B-,medium,,50
+2026-12-03T12:10+01:00,Racibórz,krew,B+,high,,100
+2026-12-03T12:10+01:00,Warszawa,krew,0+,,100,100
+2026-12-03T12:10+01:00,Warszawa,krew,A+,,100,100
+2026-12-03T12:10+01:00,Warszawa,krew,B-,,100,100
+2026-12-03T12:10+01:00,Warszawa,plytki,0-,,50,50
+2026-12-03T12:10+01:00,Warszawa,plytki,0+,,100,100
+2026-12-03T12:10+01:00,Warszawa,plytki,A+,,20,20
+2026-12-03T12:10+01:00,Warszawa,plytki,B+,,50,50
