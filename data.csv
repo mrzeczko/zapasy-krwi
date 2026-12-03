@@ -951,3 +951,5 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-03T05:10+01:00,Warszawa,plytki,A+,,5,5
 2026-12-03T05:10+01:00,Warszawa,plytki,B-,,50,50
 2026-12-03T05:10+01:00,Warszawa,plytki,B+,,20,20
+2026-12-03T08:10+01:00,Kielce,krew,B-,low,,30
+2026-12-03T08:10+01:00,Rzeszów,krew,A-,medium,,50
