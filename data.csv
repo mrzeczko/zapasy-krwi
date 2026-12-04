@@ -1038,3 +1038,7 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-04T12:10+01:00,Wrocław,krew,A+,high,,100
 2026-12-04T12:10+01:00,Wrocław,krew,B+,sufficient,,75
 2026-12-04T12:10+01:00,Wrocław,krew,AB-,critical,,10
+2026-12-04T14:10+01:00,Racibórz,krew,0-,high,,100
+2026-12-04T14:10+01:00,Racibórz,krew,A-,high,,100
+2026-12-04T14:10+01:00,Racibórz,krew,A+,medium,,50
+2026-12-04T14:10+01:00,Racibórz,krew,B-,low,,30
