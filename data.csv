@@ -1005,3 +1005,9 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-03T20:10+01:00,Racibórz,krew,B-,critical,,10
 2026-12-04T05:10+01:00,Warszawa,krew,0+,,50,50
 2026-12-04T05:10+01:00,Warszawa,plytki,B+,,20,20
+2026-12-04T08:10+01:00,Kielce,krew,A+,low,,30
+2026-12-04T08:10+01:00,Kielce,krew,B+,medium,,50
+2026-12-04T08:10+01:00,Kielce,krew,AB-,low,,30
+2026-12-04T08:10+01:00,Rzeszów,krew,0-,medium,,50
+2026-12-04T08:10+01:00,Rzeszów,krew,A+,medium,,50
+2026-12-04T08:10+01:00,Rzeszów,krew,B-,medium,,50
