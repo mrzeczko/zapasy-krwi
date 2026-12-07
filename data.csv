@@ -1072,3 +1072,9 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-07T05:10+01:00,Warszawa,plytki,AB+,,50,50
 2026-12-07T08:10+01:00,Kielce,krew,B+,sufficient,,75
 2026-12-07T08:10+01:00,Rzeszów,krew,A+,low,,30
+2026-12-07T09:10+01:00,Łódź,krew,0-,critical,,10
+2026-12-07T09:10+01:00,Łódź,krew,A-,high,,100
+2026-12-07T09:10+01:00,Łódź,krew,B-,high,,100
+2026-12-07T09:10+01:00,Szczecin,krew,0+,critical,,10
+2026-12-07T09:10+01:00,Szczecin,krew,A+,low,,30
+2026-12-07T09:10+01:00,Szczecin,krew,B-,low,,30
