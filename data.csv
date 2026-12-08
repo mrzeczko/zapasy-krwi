@@ -1140,3 +1140,10 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-08T13:10+01:00,Radom,krew,A-,low,,30
 2026-12-08T13:10+01:00,Radom,krew,A+,medium,,50
 2026-12-08T13:10+01:00,Radom,krew,AB-,medium,,50
+2026-12-08T14:10+01:00,Katowice,krew,0-,,22,22
+2026-12-08T14:10+01:00,Katowice,krew,A-,,42,42
+2026-12-08T14:10+01:00,Katowice,krew,A+,,97,97
+2026-12-08T14:10+01:00,Katowice,krew,B-,,39,39
+2026-12-08T14:10+01:00,Katowice,krew,B+,,82,82
+2026-12-08T14:10+01:00,Katowice,krew,AB-,,22,22
+2026-12-08T14:10+01:00,Katowice,krew,AB+,,100,100
