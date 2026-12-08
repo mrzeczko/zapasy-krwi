@@ -1129,3 +1129,8 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-08T10:10+01:00,Poznań,krew,A-,medium,,50
 2026-12-08T10:10+01:00,Poznań,krew,A+,medium,,50
 2026-12-08T10:10+01:00,Poznań,krew,B-,medium,,50
+2026-12-08T11:10+01:00,Poznań,krew,0-,critical,,10
+2026-12-08T11:10+01:00,Poznań,krew,A-,critical,,10
+2026-12-08T11:10+01:00,Poznań,krew,B-,critical,,10
+2026-12-08T11:10+01:00,Poznań,krew,B+,medium,,50
+2026-12-08T11:10+01:00,Poznań,krew,AB-,medium,,50
