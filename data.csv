@@ -1159,3 +1159,14 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-09T05:10+01:00,Warszawa,plytki,0+,,50,50
 2026-12-09T05:10+01:00,Warszawa,plytki,A+,,20,20
 2026-12-09T05:10+01:00,Warszawa,plytki,B-,,5,5
+2026-12-09T09:10+01:00,Gdańsk,krew,AB-,critical,,10
+2026-12-09T09:10+01:00,Kielce,krew,A+,low,,30
+2026-12-09T09:10+01:00,Kielce,krew,B+,medium,,50
+2026-12-09T09:10+01:00,Kielce,krew,AB+,medium,,50
+2026-12-09T09:10+01:00,Kraków,krew,A-,,25,25
+2026-12-09T09:10+01:00,Kraków,krew,B-,,25,25
+2026-12-09T09:10+01:00,Kraków,krew,B+,,75,75
+2026-12-09T09:10+01:00,Kraków,krew,AB-,,75,75
+2026-12-09T09:10+01:00,Łódź,krew,A-,medium,,50
+2026-12-09T09:10+01:00,Łódź,krew,B-,high,,100
+2026-12-09T09:10+01:00,Szczecin,krew,B-,low,,30
