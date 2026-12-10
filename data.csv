@@ -1199,3 +1199,10 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-10T08:10+01:00,Kielce,krew,B+,sufficient,,75
 2026-12-10T08:10+01:00,Kielce,krew,AB+,sufficient,,75
 2026-12-10T08:10+01:00,Rzeszów,krew,B+,sufficient,,75
+2026-12-10T09:10+01:00,Łódź,krew,0-,critical,,10
+2026-12-10T09:10+01:00,Łódź,krew,B-,medium,,50
+2026-12-10T09:10+01:00,Radom,plytki,0-,low,,30
+2026-12-10T09:10+01:00,Radom,plytki,0+,low,,30
+2026-12-10T09:10+01:00,Radom,plytki,A+,low,,30
+2026-12-10T09:10+01:00,Szczecin,krew,0+,low,,30
+2026-12-10T09:10+01:00,Szczecin,krew,B-,critical,,10
