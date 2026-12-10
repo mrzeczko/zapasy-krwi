@@ -1218,3 +1218,16 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-10T11:10+01:00,Racibórz,krew,AB+,medium,,50
 2026-12-10T11:10+01:00,Słupsk,krew,0-,low,,30
 2026-12-10T11:10+01:00,Słupsk,krew,A-,low,,30
+2026-12-10T12:10+01:00,Racibórz,krew,0-,medium,,50
+2026-12-10T12:10+01:00,Racibórz,krew,0+,low,,30
+2026-12-10T12:10+01:00,Racibórz,krew,A-,low,,30
+2026-12-10T12:10+01:00,Racibórz,krew,A+,low,,30
+2026-12-10T12:10+01:00,Racibórz,krew,B-,critical,,10
+2026-12-10T12:10+01:00,Racibórz,krew,AB-,critical,,10
+2026-12-10T12:10+01:00,Warszawa,krew,0-,,50,50
+2026-12-10T12:10+01:00,Warszawa,krew,0+,,100,100
+2026-12-10T12:10+01:00,Warszawa,krew,A-,,100,100
+2026-12-10T12:10+01:00,Warszawa,plytki,0+,,100,100
+2026-12-10T12:10+01:00,Warszawa,plytki,A-,,20,20
+2026-12-10T12:10+01:00,Warszawa,plytki,B-,,50,50
+2026-12-10T12:10+01:00,Warszawa,plytki,B+,,20,20
