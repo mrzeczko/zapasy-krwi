@@ -1287,3 +1287,15 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-11T12:10+01:00,Warszawa,plytki,B-,,20,20
 2026-12-11T12:10+01:00,Warszawa,plytki,B+,,50,50
 2026-12-11T12:10+01:00,Warszawa,plytki,AB+,,20,20
+2026-12-11T14:10+01:00,Katowice,krew,0-,,33,33
+2026-12-11T14:10+01:00,Katowice,krew,A-,,63,63
+2026-12-11T14:10+01:00,Katowice,krew,B-,,58,58
+2026-12-11T14:10+01:00,Katowice,krew,B+,,63,63
+2026-12-11T14:10+01:00,Katowice,krew,AB-,,32,32
+2026-12-11T14:10+01:00,Racibórz,krew,A-,medium,,50
+2026-12-11T14:10+01:00,Racibórz,krew,A+,medium,,50
+2026-12-11T14:10+01:00,Racibórz,krew,B-,critical,,10
+2026-12-11T14:10+01:00,Racibórz,krew,AB+,low,,30
+2026-12-11T14:10+01:00,Radom,krew,0-,critical,,10
+2026-12-11T14:10+01:00,Radom,krew,0+,critical,,10
+2026-12-11T14:10+01:00,Radom,krew,A-,critical,,10
