@@ -1254,3 +1254,10 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-11T05:10+01:00,Warszawa,plytki,AB+,,5,5
 2026-12-11T09:10+01:00,Lublin,krew,A+,medium,,50
 2026-12-11T09:10+01:00,Warszawa,krew,0+,,100,100
+2026-12-11T10:10+01:00,Olsztyn,krew,0-,,100,100
+2026-12-11T10:10+01:00,Poznań,krew,0-,low,,30
+2026-12-11T10:10+01:00,Poznań,krew,A-,medium,,50
+2026-12-11T10:10+01:00,Poznań,krew,A+,medium,,50
+2026-12-11T10:10+01:00,Poznań,krew,B-,medium,,50
+2026-12-11T10:10+01:00,Poznań,krew,B+,high,,100
+2026-12-11T10:10+01:00,Poznań,krew,AB-,high,,100
