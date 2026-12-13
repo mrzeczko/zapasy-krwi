@@ -1324,3 +1324,5 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-13T05:10+01:00,Warszawa,plytki,B+,,50,50
 2026-12-13T05:10+01:00,Warszawa,plytki,AB-,,20,20
 2026-12-13T05:10+01:00,Warszawa,plytki,AB+,,50,50
+2026-12-13T09:10+01:00,Szczecin,krew,A+,medium,,50
+2026-12-13T09:10+01:00,Szczecin,krew,B-,low,,30
