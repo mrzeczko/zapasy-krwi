@@ -1334,3 +1334,7 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-14T06:10+01:00,Warszawa,krew,A-,,100,100
 2026-12-14T06:10+01:00,Warszawa,plytki,A-,,5,5
 2026-12-14T06:10+01:00,Warszawa,plytki,A+,,50,50
+2026-12-14T08:10+01:00,Łódź,krew,A-,high,,100
+2026-12-14T08:10+01:00,Łódź,krew,B-,high,,100
+2026-12-14T08:10+01:00,Łódź,krew,AB+,stopped,,
+2026-12-14T08:10+01:00,Rzeszów,krew,B-,sufficient,,75
