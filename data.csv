@@ -1394,3 +1394,16 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-15T10:10+01:00,Wrocław,krew,A+,critical,,10
 2026-12-15T10:10+01:00,Wrocław,krew,B+,low,,30
 2026-12-15T10:10+01:00,Wrocław,krew,AB-,low,,30
+2026-12-15T13:10+01:00,Kalisz,krew,AB-,low,,30
+2026-12-15T13:10+01:00,Poznań,krew,0-,critical,,10
+2026-12-15T13:10+01:00,Poznań,krew,A-,critical,,10
+2026-12-15T13:10+01:00,Poznań,krew,B-,critical,,10
+2026-12-15T13:10+01:00,Poznań,krew,B+,medium,,50
+2026-12-15T13:10+01:00,Racibórz,krew,B-,low,,30
+2026-12-15T13:10+01:00,Racibórz,krew,B+,high,,100
+2026-12-15T13:10+01:00,Warszawa,plytki,0+,,100,100
+2026-12-15T13:10+01:00,Warszawa,plytki,A-,,50,50
+2026-12-15T13:10+01:00,Warszawa,plytki,A+,,100,100
+2026-12-15T13:10+01:00,Warszawa,plytki,B-,,100,100
+2026-12-15T13:10+01:00,Warszawa,plytki,B+,,20,20
+2026-12-15T13:10+01:00,Warszawa,plytki,AB-,,20,20
