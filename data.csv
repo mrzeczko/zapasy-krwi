@@ -1426,3 +1426,7 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-16T09:10+01:00,Kielce,krew,B+,medium,,50
 2026-12-16T09:10+01:00,Kielce,krew,AB+,sufficient,,75
 2026-12-16T09:10+01:00,Racibórz,krew,A+,critical,,10
+2026-12-16T10:10+01:00,Racibórz,krew,A+,low,,30
+2026-12-16T10:10+01:00,Racibórz,krew,AB+,critical,,10
+2026-12-16T10:10+01:00,Radom,plytki,A-,medium,,50
+2026-12-16T10:10+01:00,Radom,plytki,A+,medium,,50
