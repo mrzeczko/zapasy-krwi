@@ -1423,3 +1423,6 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-16T05:10+01:00,Warszawa,plytki,A-,,20,20
 2026-12-16T05:10+01:00,Warszawa,plytki,A+,,50,50
 2026-12-16T05:10+01:00,Warszawa,plytki,B+,,5,5
+2026-12-16T09:10+01:00,Kielce,krew,B+,medium,,50
+2026-12-16T09:10+01:00,Kielce,krew,AB+,sufficient,,75
+2026-12-16T09:10+01:00,Racibórz,krew,A+,critical,,10
