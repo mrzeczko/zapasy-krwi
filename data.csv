@@ -1468,3 +1468,12 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-17T08:10+01:00,Rzeszów,krew,A-,sufficient,,75
 2026-12-17T08:10+01:00,Rzeszów,krew,A+,medium,,50
 2026-12-17T08:10+01:00,Rzeszów,krew,B+,high,,100
+2026-12-17T10:10+01:00,Racibórz,krew,0+,low,,30
+2026-12-17T10:10+01:00,Racibórz,krew,AB-,critical,,10
+2026-12-17T10:10+01:00,Radom,plytki,A-,sufficient,,75
+2026-12-17T10:10+01:00,Radom,plytki,A+,sufficient,,75
+2026-12-17T10:10+01:00,Radom,plytki,B-,sufficient,,75
+2026-12-17T10:10+01:00,Radom,plytki,B+,sufficient,,75
+2026-12-17T10:10+01:00,Radom,plytki,AB-,sufficient,,75
+2026-12-17T10:10+01:00,Szczecin,krew,A-,critical,,10
+2026-12-17T10:10+01:00,Szczecin,krew,A+,high,,100
