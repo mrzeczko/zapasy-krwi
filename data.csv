@@ -1581,3 +1581,9 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-19T08:10+01:00,Szczecin,krew,B-,critical,,10
 2026-12-19T15:37+01:00,Warszawa,plytki,A-,,20,20
 2026-12-19T15:37+01:00,Warszawa,plytki,B+,,20,20
+2026-12-20T06:10+01:00,Warszawa,krew,0-,,100,100
+2026-12-20T06:10+01:00,Warszawa,plytki,A-,,50,50
+2026-12-20T06:10+01:00,Warszawa,plytki,B-,,100,100
+2026-12-20T06:10+01:00,Warszawa,plytki,B+,,100,100
+2026-12-20T06:10+01:00,Warszawa,plytki,AB-,,50,50
+2026-12-20T06:10+01:00,Warszawa,plytki,AB+,,100,100
