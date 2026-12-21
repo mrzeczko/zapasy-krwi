@@ -1590,3 +1590,5 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-20T12:10+01:00,Warszawa,krew,0-,,50,50
 2026-12-20T12:10+01:00,Warszawa,plytki,A-,,20,20
 2026-12-20T12:10+01:00,Warszawa,plytki,AB-,,20,20
+2026-12-21T08:10+01:00,Kielce,krew,A+,low,,30
+2026-12-21T08:10+01:00,Kielce,krew,B+,low,,30
