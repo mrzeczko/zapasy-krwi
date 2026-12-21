@@ -1612,3 +1612,5 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-21T14:10+01:00,Radom,krew,0-,critical,,10
 2026-12-21T14:10+01:00,Radom,krew,A-,critical,,10
 2026-12-21T14:10+01:00,Radom,krew,A+,medium,,50
+2026-12-21T15:10+01:00,Wałbrzych,krew,0+,sufficient,,75
+2026-12-21T15:10+01:00,Wałbrzych,krew,A+,sufficient,,75
