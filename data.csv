@@ -1595,3 +1595,6 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-21T10:10+01:00,Łódź,krew,B-,high,,100
 2026-12-21T10:10+01:00,Słupsk,krew,0-,critical,,10
 2026-12-21T10:10+01:00,Słupsk,krew,A+,sufficient,,75
+2026-12-21T10:41+01:00,Poznań,krew,0+,high,,100
+2026-12-21T10:41+01:00,Poznań,krew,A+,high,,100
+2026-12-21T10:41+01:00,Poznań,krew,AB-,medium,,50
