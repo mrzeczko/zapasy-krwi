@@ -1632,3 +1632,6 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-22T08:10+01:00,Rzeszów,krew,0-,medium,,50
 2026-12-22T08:10+01:00,Rzeszów,krew,B-,high,,100
 2026-12-22T08:10+01:00,Rzeszów,krew,AB-,high,,100
+2026-12-22T09:10+01:00,Gdańsk,krew,0-,medium,,50
+2026-12-22T09:10+01:00,Gdańsk,krew,B-,medium,,50
+2026-12-22T09:10+01:00,Gdańsk,krew,AB-,medium,,50
