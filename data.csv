@@ -1635,3 +1635,7 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-22T09:10+01:00,Gdańsk,krew,0-,medium,,50
 2026-12-22T09:10+01:00,Gdańsk,krew,B-,medium,,50
 2026-12-22T09:10+01:00,Gdańsk,krew,AB-,medium,,50
+2026-12-22T10:10+01:00,Poznań,krew,0-,high,,100
+2026-12-22T10:10+01:00,Poznań,krew,A-,high,,100
+2026-12-22T10:10+01:00,Poznań,krew,B-,high,,100
+2026-12-22T10:10+01:00,Słupsk,krew,0-,medium,,50
