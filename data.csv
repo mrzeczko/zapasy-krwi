@@ -1625,3 +1625,10 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-22T05:10+01:00,Warszawa,plytki,B-,,20,20
 2026-12-22T05:10+01:00,Warszawa,plytki,AB+,,50,50
 2026-12-22T07:10+01:00,Warszawa,krew,A-,,100,100
+2026-12-22T08:10+01:00,Kielce,krew,A+,medium,,50
+2026-12-22T08:10+01:00,Kielce,krew,B+,medium,,50
+2026-12-22T08:10+01:00,Kielce,krew,AB+,medium,,50
+2026-12-22T08:10+01:00,Łódź,krew,AB+,high,,100
+2026-12-22T08:10+01:00,Rzeszów,krew,0-,medium,,50
+2026-12-22T08:10+01:00,Rzeszów,krew,B-,high,,100
+2026-12-22T08:10+01:00,Rzeszów,krew,AB-,high,,100
