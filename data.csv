@@ -1664,3 +1664,11 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-22T15:10+01:00,Racibórz,krew,A+,medium,,50
 2026-12-22T16:10+01:00,Racibórz,krew,0+,medium,,50
 2026-12-22T22:10+01:00,Racibórz,krew,AB+,low,,30
+2026-12-23T02:10+01:00,Racibórz,krew,0-,critical,,10
+2026-12-23T02:10+01:00,Racibórz,krew,0+,critical,,10
+2026-12-23T02:10+01:00,Racibórz,krew,A-,critical,,10
+2026-12-23T02:10+01:00,Racibórz,krew,A+,critical,,10
+2026-12-23T02:10+01:00,Racibórz,krew,B-,critical,,10
+2026-12-23T02:10+01:00,Racibórz,krew,B+,critical,,10
+2026-12-23T02:10+01:00,Racibórz,krew,AB-,critical,,10
+2026-12-23T02:10+01:00,Racibórz,krew,AB+,critical,,10
