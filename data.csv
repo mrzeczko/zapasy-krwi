@@ -1754,3 +1754,7 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-25T21:10+01:00,Poznań,krew,B-,medium,,50
 2026-12-26T06:10+01:00,Warszawa,plytki,B+,,20,20
 2026-12-26T06:10+01:00,Warszawa,plytki,AB+,,100,100
+2026-12-26T13:10+01:00,Warszawa,plytki,0-,,50,50
+2026-12-26T13:10+01:00,Warszawa,plytki,0+,,50,50
+2026-12-26T13:10+01:00,Warszawa,plytki,A+,,20,20
+2026-12-26T13:10+01:00,Warszawa,plytki,AB+,,50,50
