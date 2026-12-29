@@ -1822,3 +1822,9 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2026-12-29T13:10+01:00,Szczecin,krew,A-,low,,30
 2026-12-29T13:10+01:00,Szczecin,krew,B-,low,,30
 2026-12-29T14:10+01:00,Kielce,krew,0+,medium,,50
+2026-12-29T14:56+01:00,Katowice,krew,0-,,31,31
+2026-12-29T14:56+01:00,Katowice,krew,A-,,74,74
+2026-12-29T14:56+01:00,Katowice,krew,B-,,77,77
+2026-12-29T14:56+01:00,Katowice,krew,B+,,88,88
+2026-12-29T14:56+01:00,Katowice,krew,AB-,,28,28
+2026-12-29T14:56+01:00,Racibórz,krew,A+,medium,,50
