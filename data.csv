@@ -1907,3 +1907,5 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2027-01-01T08:10+01:00,Szczecin,krew,0+,high,,100
 2027-01-01T08:10+01:00,Szczecin,krew,B-,high,,100
 2027-01-01T11:10+01:00,Poznań,krew,0-,medium,,50
+2027-01-01T12:10+01:00,Warszawa,plytki,0+,,20,20
+2027-01-01T12:10+01:00,Warszawa,plytki,A+,,20,20
