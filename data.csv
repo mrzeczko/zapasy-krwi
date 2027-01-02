@@ -1914,3 +1914,6 @@ czas,centrum,typ,grupa,poziom,procent,wartosc
 2027-01-02T08:10+01:00,Szczecin,krew,0-,low,,30
 2027-01-02T08:10+01:00,Szczecin,krew,A-,high,,100
 2027-01-02T08:10+01:00,Szczecin,krew,B-,medium,,50
+2027-01-02T11:10+01:00,Racibórz,krew,A+,critical,,10
+2027-01-02T11:10+01:00,Racibórz,krew,B-,critical,,10
+2027-01-02T11:10+01:00,Racibórz,krew,B+,medium,,50
